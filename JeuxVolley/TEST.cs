@@ -22,7 +22,7 @@ namespace JeuxVolley
             DatabaseClass.InsertValueIntoCoach("Coach", "One", 58, 91, 18, 150000);
             DatabaseClass.InsertValueIntoMatch(date1, 1, 2, 60, 25, 1, 2, 1);
             DatabaseClass.DeleteValueFromTable("PARTIE", 2);
-            DatabaseClass.UdpdateStringValueFromTable("PARTIE", "nom", 1, "Nom nouveau");
+            DatabaseClass.UpdateValueInTable("PARTIE", "nom", 1, "Nom nouveau");
             List<Dictionary<string, object?>> donnéeDansPartie = DatabaseClass.ReadAllValueFromTable("Partie");
             List<Dictionary<string, object?>> donnéeDansJoueur = DatabaseClass.ReadAllValueFromTable("Joueur");
 
@@ -32,7 +32,7 @@ namespace JeuxVolley
             }
             Console.WriteLine("\n");
 
-            Dictionary<string, object?> test = DatabaseClass.ObtainValuesForId("equipe", "2");
+            Dictionary<string, object?> test = DatabaseClass.ObtainLineFromTable("equipe","ID", "2");
             foreach (var kvp in test)
             {
                 Console.WriteLine(kvp.Key + " " + kvp.Value);
