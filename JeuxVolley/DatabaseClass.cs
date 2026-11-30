@@ -16,49 +16,49 @@ public class DatabaseClass
         var tableCmd = databaseConnection.CreateCommand();
         tableCmd.CommandText = @"CREATE TABLE IF NOT EXISTS PARTIE (
                                     id INTEGER PRIMARY KEY AUTOINCREMENT,
-                                    Nom_Equipe VARCHAR(100) NOT NULL UNIQUE)STRICT;
+                                    Nom TEXT NOT NULL UNIQUE)STRICT;
                                 CREATE TABLE IF NOT EXISTS TOURNOI (
                                     id INTEGER PRIMARY KEY AUTOINCREMENT,
-                                    division VARCHAR(50) NOT NULL,
+                                    division TEXT NOT NULL,
                                     id_partie INTEGER NOT NULL,
                                     FOREIGN KEY (id_partie) REFERENCES PARTIE(id) ON DELETE CASCADE)STRICT;
                                 CREATE TABLE IF NOT EXISTS EQUIPE (
                                     id INTEGER PRIMARY KEY AUTOINCREMENT,
-                                    Nom_Equipe VARCHAR(100) NOT NULL,
-                                    ville_origine VARCHAR(100),
-                                    est_rival BOOLEAN DEFAULT 0)STRICT;
+                                    Nom_Equipe TEXT NOT NULL,
+                                    ville_origine TEXT,
+                                    est_rival INTEGER DEFAULT 0)STRICT;
                                 CREATE TABLE IF NOT EXISTS JOUEUR (
                                     id INTEGER PRIMARY KEY AUTOINCREMENT,
-                                    Nom_Joueur VARCHAR(50) NOT NULL,
-                                    Prenom_Joueur VARCHAR(50) NOT NULL,
+                                    Nom_Joueur TEXT NOT NULL,
+                                    Prenom_Joueur TEXT NOT NULL,
                                     attaque INTEGER DEFAULT 50,
                                     defense INTEGER DEFAULT 50,
                                     passe INTEGER DEFAULT 50,
                                     energie INTEGER DEFAULT 100,
-                                    blessure BOOLEAN DEFAULT 0,
-                                    prix DECIMAL(10,2) DEFAULT 0.00,
-                                    note DECIMAL(3,1) DEFAULT 0.0,
+                                    blessure INTEGER DEFAULT 0,
+                                    prix REAL,
+                                    note REAL,
                                     id_equipe INTEGER NULL,
                                     FOREIGN KEY (id_equipe) REFERENCES EQUIPE(id) ON DELETE SET NULL,
-                                    UNIQUE (nom,prenom))STRICT;
+                                    UNIQUE (Nom_Joueur,Prenom_Joueur))STRICT;
                                 CREATE TABLE IF NOT EXISTS COACH (
                                     id INTEGER PRIMARY KEY AUTOINCREMENT,
-                                    Nom_Coach VARCHAR(50) NOT NULL,
-                                    Prenom_Coach VARCHAR(50) NOT NULL,
+                                    Nom_Coach TEXT NOT NULL,
+                                    Prenom_Coach TEXT NOT NULL,
                                     boost_attaque INTEGER DEFAULT 0,
                                     boost_defense INTEGER DEFAULT 0,
                                     boost_passe INTEGER DEFAULT 0,
-                                    prix DECIMAL(10,2) DEFAULT 0.00,
+                                    prix REAL,
                                     id_equipe INTEGER NULL,
                                     FOREIGN KEY (id_equipe) REFERENCES EQUIPE(id) ON DELETE SET NULL,
-                                    UNIQUE (nom,prenom))STRICT;
+                                    UNIQUE (Nom_Coach,Prenom_Coach))STRICT;
                                 CREATE TABLE IF NOT EXISTS MATCH (
                                     id INTEGER PRIMARY KEY AUTOINCREMENT,
-                                    date_match DATE NOT NULL,
+                                    date_match TEXT NOT NULL,
                                     score_equipe1 INTEGER DEFAULT 0,
                                     score_equipe2 INTEGER DEFAULT 0,
-                                    vainqueur VARCHAR(100) NULL,
-                                    perdant VARCHAR(100) NULL,
+                                    vainqueur TEXT NULL,
+                                    perdant TEXT NULL,
                                     id_tournoi INTEGER NOT NULL,
                                     id_equipe_domicile INTEGER NOT NULL,
                                     id_equipe_exterieur INTEGER NOT NULL,
@@ -74,7 +74,7 @@ public class DatabaseClass
     {
         databaseConnection.Open();
         var tableCmd = databaseConnection.CreateCommand();
-        string SQLiteQuery = @"
+        tableCmd.CommandText = @"
             -- Insertion de 4 Équipes[cite: 13]
             INSERT OR IGNORE INTO EQUIPE (Nom_Equipe, ville_origine, est_rival) VALUES
             ('FC Rouen', 'Rouen', 0),
