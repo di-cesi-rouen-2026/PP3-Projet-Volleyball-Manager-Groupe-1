@@ -67,12 +67,12 @@ Console.Clear();
 // Stats Joueur
 int att = 70;
 int def = 70;
-int pass = 100;
+int pass = 70;
 
 // Stats IA
 int attad = 70;
 int defad = 70;
-int passad = 100;
+int passad = 70;
 
 // Logique Score
 int point = 0;
