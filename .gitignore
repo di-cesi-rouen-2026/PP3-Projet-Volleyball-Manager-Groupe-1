@@ -23,7 +23,10 @@ out/
 # Réglages et données des IDE
 # ===========================================================================
 .idea/
+.vs/
 .vscode/
+*.user
+*.suo
 *.swp
 *.swo
 *.[0-9]backup
@@ -52,7 +55,7 @@ node_modules/
 .yarn/install-state.gz
 
 # ===========================================================================
-JSPM (si utilisé)
+# JSPM (si utilisé)
 # nodejs pnpm yarn JSPM jsconfig.json
 .npm/
 .pnpm-cache/
@@ -60,21 +63,21 @@ JSPM (si utilisé)
 .manifests/
 
 # ===========================================================================
-Node.js (si nécessaire)
+# Node.js (si nécessaire)
 # data.txt .cache
 
 # ===========================================================================
-TypeScript
+# TypeScript
 #.tsbuildinfo
 
 # ===========================================================================
-Fichiers de build TypeScript / Babel / tsc
+# Fichiers de build TypeScript / Babel / tsc
 #.tsbuildinfo
 *.jsw
 *.jsb
 
 # ===========================================================================
-Configuration spécifique au projet
+# Configuration spécifique au projet
 # Configuration locale, secrets : jamais dans le dépôt
 .env
 .env.*.local
