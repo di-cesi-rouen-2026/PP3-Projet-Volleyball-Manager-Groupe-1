@@ -23,7 +23,7 @@
         </Grid.ColumnDefinitions>
 
         <Grid.Background>
-            <ImageBrush ImageSource="/images/Background-Menu.png"/>
+            <ImageBrush ImageSource="/VolleyballManagerInterface;component/images/Background-Menu.png"/>
         </Grid.Background>
 
         <Grid Grid.ColumnSpan="3" Grid.Row="0" Style="{StaticResource HeaderApparence}">
@@ -33,7 +33,7 @@
 
         <Grid Grid.Column="1" Grid.Row="2" Width="600" Height="350" HorizontalAlignment="Center" VerticalAlignment="Center">
             <Grid.Background>
-                <ImageBrush ImageSource="/images/menu.jpg" Stretch="Fill"/>
+                <ImageBrush ImageSource="/VolleyballManagerInterface;component/images/menu.jpg" Stretch="Fill"/>
             </Grid.Background>
 
             <Grid.RowDefinitions>
@@ -108,7 +108,7 @@
                     <TextBlock Text="SELECTIONNE LA PHOTO DU JOUEUR" Foreground="#3B71CA" FontSize="8.5" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,4"/>
                     <Button x:Name="BT_creationjoueur_photo" Width="126" Height="116" Background="#343440" BorderBrush="#3B71CA" BorderThickness="1.5" Padding="0" Cursor="Hand" Click="BT_selection_photo_Click">
                         <Grid Width="122" Height="112">
-                            <Image x:Name="IMG_creationjoueur_photo_joueur" Source="/images/perso.png" Stretch="UniformToFill"/>
+                            <Image x:Name="IMG_creationjoueur_photo_joueur" Source="/VolleyballManagerInterface;component/images/perso.png" Stretch="UniformToFill"/>
                         </Grid>
                     </Button>
                 </StackPanel>

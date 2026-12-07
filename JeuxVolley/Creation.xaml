@@ -8,7 +8,7 @@
         Title="VolleyBall Manager" Height="600" Width="1000">
     <Grid Width="1000" Height="600" AutomationProperties.Name="1">
         <Grid.Background>
-            <ImageBrush ImageSource="/images/Background-Menu.png"/>
+            <ImageBrush ImageSource="/VolleyballManagerInterface;component/images/Background-Menu.png"/>
         </Grid.Background>
 
         <Grid.RowDefinitions>
@@ -26,7 +26,7 @@
 
         <Grid Grid.Column="1" HorizontalAlignment="Left" Height="350" Grid.Row="2" VerticalAlignment="Center" Width="600" Panel.ZIndex="-1">
             <Grid.Background>
-                <ImageBrush ImageSource="/images/menu.jpg"/>
+                <ImageBrush ImageSource="/VolleyballManagerInterface;component/images/menu.jpg"/>
             </Grid.Background>
             
             <TextBlock x:Name="TB_creation_title_P1" Margin="0,50,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="40" Foreground="White" FontSize="30" HorizontalAlignment="Center"><Run Language="fr-fr" Text="SUPER VOLLEYBALL"/><LineBreak/><Run Language="fr-fr"/></TextBlock>
