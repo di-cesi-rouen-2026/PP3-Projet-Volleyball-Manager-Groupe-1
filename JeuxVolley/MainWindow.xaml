@@ -7,7 +7,7 @@
         WindowStartupLocation="CenterScreen"
         ResizeMode="NoResize"
         WindowStyle="None"
-        Icon="/VolleyballManagerInterface;component/images/Icon.ico"
+        Icon="/images/Icon.ico"
         Background="White">
 
     <Grid>
