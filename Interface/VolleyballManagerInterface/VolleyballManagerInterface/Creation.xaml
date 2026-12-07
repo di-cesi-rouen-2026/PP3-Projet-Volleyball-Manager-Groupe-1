@@ -5,7 +5,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:local="clr-namespace:VolleyballManagerInterface"
         mc:Ignorable="d"
-        Title="VolleyBall Manager" Height="616" Width="1000">
+        Title="VolleyBall Manager" Height="600" Width="1000">
     <Grid Width="1000" Height="600" AutomationProperties.Name="1">
         <Grid.Background>
             <ImageBrush ImageSource="/images/Background-Menu.png"/>

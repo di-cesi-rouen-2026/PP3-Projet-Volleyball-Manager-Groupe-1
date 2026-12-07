@@ -28,10 +28,14 @@ namespace VolleyballManagerInterface
             NavigationService.Navigate(new Accueil());
         }
 
-        private void BT_bonus_continuer_Click(object sender, RoutedEventArgs e)
+        private void BT_continuer_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new Creation());
+        }
+
+        private void BT_selection_photo_Click(object sender, RoutedEventArgs e)
         {
             // a faire
         }
-
     }
 }

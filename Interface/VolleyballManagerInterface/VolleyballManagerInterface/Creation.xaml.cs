@@ -25,7 +25,7 @@ namespace VolleyballManagerInterface
 
         private void BT_new_coach_Click(object sender, RoutedEventArgs e)
         {
-            // a faire
+            NavigationService.Navigate(new CreationCoach());
         }
 
         private void BT_new_player_Click(object sender, RoutedEventArgs e)

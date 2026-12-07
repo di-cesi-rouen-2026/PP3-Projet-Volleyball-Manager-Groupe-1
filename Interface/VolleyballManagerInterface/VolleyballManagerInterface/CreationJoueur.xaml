@@ -5,10 +5,10 @@
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
       xmlns:local="clr-namespace:VolleyballManagerInterface"
       mc:Ignorable="d"
-      Title="VolleyBall Manager" Height="616" Width="1000"
+      Title="VolleyBall Manager" Height="600" Width="1000"
       FontFamily="Segoe UI">
 
-    <Grid Width="1000" Height="600">
+    <Grid Width="1000" Height="600" AutomationProperties.Name="1">
         <Grid.RowDefinitions>
             <RowDefinition Height="50"/>
             <RowDefinition Height="75"/>
@@ -19,11 +19,11 @@
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="200"/>
             <ColumnDefinition Width="600"/>
-            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="200"/>
         </Grid.ColumnDefinitions>
 
         <Grid.Background>
-            <ImageBrush ImageSource="/images/Background-Menu.png" Stretch="UniformToFill"/>
+            <ImageBrush ImageSource="/images/Background-Menu.png"/>
         </Grid.Background>
 
         <Grid Grid.ColumnSpan="3" Grid.Row="0" Style="{StaticResource HeaderApparence}">
@@ -63,9 +63,9 @@
                         </Grid.ColumnDefinitions>
 
                         <TextBlock Grid.Column="0" Text="PRENOM" Foreground="#38BDF8" FontSize="9.5" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,8,0"/>
-                        <TextBox Grid.Column="1" x:Name="TB_creaationjoueur_firstname" Height="22" VerticalAlignment="Center" Margin="0,0,16,0" FontSize="10" FontWeight="SemiBold" Padding="6,0" VerticalContentAlignment="Center" Background="#090922" Foreground="White" CaretBrush="White" BorderBrush="#3B71CA" BorderThickness="1"/>
+                        <TextBox Grid.Column="1" x:Name="TB_creationjoueur_firstname" Height="22" VerticalAlignment="Center" Margin="0,0,16,0" FontSize="10" FontWeight="SemiBold" Padding="6,0" VerticalContentAlignment="Center" Background="#090922" Foreground="White" CaretBrush="White" BorderBrush="#3B71CA" BorderThickness="1"/>
                         <TextBlock Grid.Column="2" Text="NOM" Foreground="#38BDF8" FontSize="9.5" FontWeight="Bold" VerticalAlignment="Center" Margin="0,0,8,0"/>
-                        <TextBox Grid.Column="3" x:Name="TB_creaationjoueur_lastname" Height="22" VerticalAlignment="Center" Margin="0,0,16,0" FontSize="10" FontWeight="SemiBold" Padding="6,0" VerticalContentAlignment="Center" Background="#090922" Foreground="White" CaretBrush="White" BorderBrush="#3B71CA" BorderThickness="1"/>
+                        <TextBox Grid.Column="3" x:Name="TB_creationjoueur_lastname" Height="22" VerticalAlignment="Center" Margin="0,0,16,0" FontSize="10" FontWeight="SemiBold" Padding="6,0" VerticalContentAlignment="Center" Background="#090922" Foreground="White" CaretBrush="White" BorderBrush="#3B71CA" BorderThickness="1"/>
                     </Grid>
 
                     <Grid Margin="2,0" Grid.IsSharedSizeScope="True">
@@ -86,39 +86,34 @@
                         </Grid.ColumnDefinitions>
 
                         <TextBlock Grid.Row="0" Grid.Column="0" Text="ATTAQUE:" Foreground="White" FontSize="8" FontWeight="SemiBold" VerticalAlignment="Center"/>
-                        <TextBox x:Name="TB_bonus_attaque" Grid.Row="0" Grid.Column="1" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
+                        <TextBox x:Name="TB_creationjoueur_attaque" Grid.Row="0" Grid.Column="1" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
 
                         <TextBlock Grid.Row="0" Grid.Column="3" Text="DEFENSE:" Foreground="White" FontSize="8" FontWeight="SemiBold" VerticalAlignment="Center"/>
-                        <TextBox x:Name="TB_bonus_defense" Grid.Row="0" Grid.Column="4" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
+                        <TextBox x:Name="TB_creationjoueur_defense" Grid.Row="0" Grid.Column="4" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
 
                         <TextBlock Grid.Row="0" Grid.Column="6" Text="PASSE:" Foreground="White" FontSize="8" FontWeight="SemiBold" VerticalAlignment="Center"/>
-                        <TextBox x:Name="TB_bonus_passe" Grid.Row="0" Grid.Column="7" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
+                        <TextBox x:Name="TB_creationjoueur_passe" Grid.Row="0" Grid.Column="7" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
 
                         <TextBlock Grid.Row="2" Grid.Column="0" Text="ENERGIE:" Foreground="White" FontSize="8" FontWeight="SemiBold" VerticalAlignment="Center"/>
-                        <TextBox x:Name="TB_bonus_energie" Grid.Row="2" Grid.Column="1" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
+                        <TextBox x:Name="TB_creationjoueur_energie" Grid.Row="2" Grid.Column="1" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
 
                         <TextBlock Grid.Row="2" Grid.Column="3" Text="NOTE:" Foreground="White" FontSize="8" FontWeight="SemiBold" VerticalAlignment="Center"/>
-                        <TextBox x:Name="TB_bonus_note" Grid.Row="2" Grid.Column="4" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
+                        <TextBox x:Name="TB_creationjoueur_note" Grid.Row="2" Grid.Column="4" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
 
                         <TextBlock Grid.Row="2" Grid.Column="6" Text="PRIX:" Foreground="White" FontSize="8" FontWeight="SemiBold" VerticalAlignment="Center"/>
-                        <TextBox x:Name="TB_bonus_prix" Grid.Row="2" Grid.Column="7" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
+                        <TextBox x:Name="TB_creationjoueur_prix" Grid.Row="2" Grid.Column="7" Height="22" VerticalAlignment="Center" Text="0" FontSize="8.5" FontWeight="Bold" TextAlignment="Center" VerticalContentAlignment="Center" Background="#090922" Foreground="#38BDF8" CaretBrush="#38BDF8" BorderBrush="#3B71CA" BorderThickness="1" Margin="4,0,0,0"/>
                     </Grid>
                 </StackPanel>
                 <StackPanel Grid.Column="2" HorizontalAlignment="Center" VerticalAlignment="Center">
                     <TextBlock Text="SELECTIONNE LA PHOTO DU JOUEUR" Foreground="#3B71CA" FontSize="8.5" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,4"/>
-                    <Button x:Name="BT_selection_photo" Width="126" Height="116" Background="#343440" BorderBrush="#3B71CA" BorderThickness="1.5" Padding="0" Cursor="Hand" Click="BT_selection_photo_Click">
+                    <Button x:Name="BT_creationjoueur_photo" Width="126" Height="116" Background="#343440" BorderBrush="#3B71CA" BorderThickness="1.5" Padding="0" Cursor="Hand" Click="BT_selection_photo_Click">
                         <Grid Width="122" Height="112">
-                            <Path Data="M61,16 C73,16 82,25 82,38 C82,48 78,56 72,60 L72,68 C92,73 105,82 106,96 C107,103 99,107 61,107 C23,107 15,103 16,96 C17,82 30,73 50,68 L50,60 C44,56 40,48 40,38 C40,25 49,16 61,16 Z"
-                                  Fill="#08080C" Stretch="Uniform" Margin="14,8,14,4"/>
-
-                            <Image x:Name="IMG_photo_joueur"
-                                   Stretch="UniformToFill"/>
+                            <Image x:Name="IMG_creationjoueur_photo_joueur" Source="/images/perso.png" Stretch="UniformToFill"/>
                         </Grid>
                     </Button>
                 </StackPanel>
             </Grid>
-
-            <Button x:Name="BT_bonus_continuer" Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,14,0,0" Width="190" Height="28" Content="CONTINUER →" FontSize="12" FontWeight="Bold" Background="#CC8238" Foreground="White" BorderBrush="#895500" Style="{StaticResource BoutonApparence}" Click="BT_bonus_continuer_Click"/>
+            <Button x:Name="BT_creationjoueur_continuer" Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,14,0,0" Width="190" Height="28" Content="CONTINUER →" FontSize="12" FontWeight="Bold" Background="#CC8238" Foreground="White" BorderBrush="#895500" Style="{StaticResource BoutonApparence}" Click="BT_continuer_Click"/>
         </Grid>
     </Grid>
 </Page>

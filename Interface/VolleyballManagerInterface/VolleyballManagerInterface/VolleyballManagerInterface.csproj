@@ -10,7 +10,6 @@
 
   <ItemGroup>
     <None Remove="images\59070191-user-icon-man-profile-businessman-avatar-person-icon-in-vector-illustration %281%29.png" />
-    <None Remove="images\59070191-user-icon-man-profile-businessman-avatar-person-icon-in-vector-illustration.png" />
     <None Remove="images\Background-Menu.png" />
     <None Remove="images\menu.jpg" />
   </ItemGroup>
@@ -19,7 +18,7 @@
     <Resource Include="images\59070191-user-icon-man-profile-businessman-avatar-person-icon-in-vector-illustration (1).png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
-    <Resource Include="images\59070191-user-icon-man-profile-businessman-avatar-person-icon-in-vector-illustration.png">
+    <Resource Include="images\perso.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="images\Background-Menu.png">
