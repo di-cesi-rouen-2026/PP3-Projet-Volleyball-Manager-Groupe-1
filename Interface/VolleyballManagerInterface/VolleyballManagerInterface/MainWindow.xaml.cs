@@ -19,6 +19,8 @@ namespace VolleyballManagerInterface
         public MainWindow()
         {
             InitializeComponent();
+            MainFrame.Navigate(new Accueil());
         }
+
     }
 }
