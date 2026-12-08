@@ -12,8 +12,7 @@
                         BorderBrush="{TemplateBinding BorderBrush}"  
                         BorderThickness="1"  
                         CornerRadius="8">
-                        <ContentPresenter HorizontalAlignment="Center"
-                                      VerticalAlignment="Center"/>
+                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
                     </Border>
                     <ControlTemplate.Triggers>
                         <Trigger Property="IsMouseOver" Value="True">
@@ -41,6 +40,26 @@
         <Setter Property="FontSize" Value="24" />
         <Setter Property="FontWeight" Value="SemiBold" />
         <Setter Property="Text" Value="SUPER VOLLEYBALL MANAGER 2026"/>
+    </Style>
+
+    <!--Player Card Apparence-->
+    <Style x:Key="PlayerCardStyle" TargetType="Border">
+         <Setter Property="Background" Value="#D91B1B26"/>
+        <Setter Property="BorderBrush" Value="#555577"/>
+        <Setter Property="BorderThickness" Value="1.5"/>
+        <Setter Property="CornerRadius" Value="8"/>
+        <Setter Property="Margin" Value="5"/>
+        <Setter Property="Padding" Value="5"/>
+    </Style>
+
+    <!--Player Name Apparence-->
+    <Style x:Key="PlayerNameStyle" TargetType="TextBlock">
+        <Setter Property="Foreground" Value="White"/>
+        <Setter Property="FontSize" Value="13"/>
+        <Setter Property="FontWeight" Value="SemiBold"/>
+        <Setter Property="HorizontalAlignment" Value="Center"/>
+        <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+        <Setter Property="Margin" Value="0,0,0,3"/>
     </Style>
 
 </ResourceDictionary>

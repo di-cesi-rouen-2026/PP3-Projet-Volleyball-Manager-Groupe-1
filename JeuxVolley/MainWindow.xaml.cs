@@ -9,7 +9,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace VolleyballManagerInterface
+namespace JeuxVolley
 {
     /// <summary>
     /// Interaction logic for MainWindow.xaml

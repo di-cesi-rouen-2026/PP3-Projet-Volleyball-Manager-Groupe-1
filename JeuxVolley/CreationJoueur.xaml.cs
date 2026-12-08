@@ -11,7 +11,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace VolleyballManagerInterface
+namespace JeuxVolley
 {
     /// <summary>
     /// Logique d'interaction pour CreationJoueur.xaml
@@ -36,6 +36,11 @@ namespace VolleyballManagerInterface
         private void BT_selection_photo_Click(object sender, RoutedEventArgs e)
         {
             // a faire
+        }
+
+        private void TB_creationjoueur_firstname_TextChanged(object sender, TextChangedEventArgs e)
+        {
+
         }
     }
 }

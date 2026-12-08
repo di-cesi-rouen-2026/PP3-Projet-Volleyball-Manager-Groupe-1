@@ -11,7 +11,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace VolleyballManagerInterface
+namespace JeuxVolley
 {
     /// <summary>
     /// Logique d'interaction pour Accueil.xaml

@@ -11,7 +11,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace VolleyballManagerInterface
+namespace JeuxVolley
 {
     /// <summary>
     /// Logique d'interaction pour Creation.xaml
@@ -37,5 +37,11 @@ namespace VolleyballManagerInterface
         {
             NavigationService.Navigate(new Accueil());
         }
+
+        private void BT_continue_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new NouvellePartie());
+        }
     }
 }
+
