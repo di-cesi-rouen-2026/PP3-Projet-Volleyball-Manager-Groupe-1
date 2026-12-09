@@ -23,4 +23,4 @@
 - Gestion de calendrier (Activité, entrainement, pause)
 
 
-- Outils = WPF, SQLlite
+- Outils = WSL, SQLlite

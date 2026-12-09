@@ -1,129 +1,16 @@
-# ===========================================================================
-# Fichiers système Windows
-# ===========================================================================
-.DS_Store
-Thumbs.db
-Desktop.ini
-$RECYCLE.BIN/
-*.tmp
-*.log
-
-# ===========================================================================
-# Fichiers produits par la compilation / build
-# ===========================================================================
+# Fichiers produits par la compilation : ils se régénèrent, on ne les versionne pas
 bin/
 obj/
-build/
-dist/
-out/
-.vscode/build-output/
-*.[0-9]*~
 
-# ===========================================================================
-# Réglages et données des IDE
-# ===========================================================================
+# Réglages personnels des IDE
 .idea/
-.vscode/
-*.swp
-*.swo
-*.[0-9]backup
-.settings/
+.vs/
+*.user
 
-# ===========================================================================
-# Environnement de développement Python
-# ===========================================================================
-__pycache__/
-*.py[cod]
-*$.*lib
-.Python
-venv/
-.venv/
-env/
-.env/python/
-*.egg-info/
-*.eggs/
-pip-log.txt
-
-# ===========================================================================
-# Gestion de paquets (npm/yarn/pnp)
-# ===========================================================================
-node_modules/
-.pnpm-store/
-.yarn/install-state.gz
-
-# ===========================================================================
-JSPM (si utilisé)
-# nodejs pnpm yarn JSPM jsconfig.json
-.npm/
-.pnpm-cache/
-.jsbundle/
-.manifests/
-
-# ===========================================================================
-Node.js (si nécessaire)
-# data.txt .cache
-
-# ===========================================================================
-TypeScript
-#.tsbuildinfo
-
-# ===========================================================================
-Fichiers de build TypeScript / Babel / tsc
-#.tsbuildinfo
-*.jsw
-*.jsb
-
-# ===========================================================================
-Configuration spécifique au projet
-# Configuration locale, secrets : jamais dans le dépôt
-.env
-.env.*.local
-.env.production
-env.development
-env.local.example
-
-# Fichiers de logs
-logs/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-*.log
-
-# Fichiers de tests
-coverage/
-.nyc_output/
-*.lcov
-
-# Fichiers d'exportation / build web
-.output-cache/
-
-# Fichiers temporaires
-*.tmp
-temp/
-.tmp/
-
-# Fichiers de test manuels
-.test-results/
-
-# Scripts qui génèrent des fichiers de configuration locaux
-# Ignore les fichiers générés pour différentes plateformes
-platforms.json
-platform.*
-
-# Ordinateurs partagés et autres fichiers systèmes macOS/Linux
+# Fichiers système
 .DS_Store
-.fscache/
-*.pyc
+Thumbs.db
 
-# Fichiers spécifiques aux frameworks utilisés (React, Vue, etc.)
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.lintereports/
-.eslintcache/
-
-# Fichiers de compilation et cache
-.cache/
-.parcel-cache/
-.build/
-build-output/
+# Secrets : jamais dans un dépôt
+.env
+*.secret
