@@ -34,6 +34,7 @@
             <TextBlock x:Name="TB_main_title_P2" Margin="0,80,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Height="40" Foreground="#FF5058CC" FontSize="30" HorizontalAlignment="Center"><Run Language="fr-fr" Text="MANAGER 2026"/><LineBreak/><Run Language="fr-fr"/></TextBlock>
             <Button x:Name="BT_main_new_game" Margin="100,150,100,0" Content="NOUVELLE PARTIE" VerticalAlignment="Top" FontSize="15" Background="#CC8238" Foreground="White" BorderBrush="#895500" Height="30" Style="{StaticResource BoutonApparence}" Click="BT_new_game_Click"/>
             <Button x:Name="BT_main_resume_game" Margin="100,200,100,0" Content="REPRENDRE UNE PARTIE" VerticalAlignment="Top" FontSize="15" Background="#252531" Foreground="White" BorderBrush="Black" Height="30" Style="{StaticResource BoutonApparence}" Click="BT_resume_Click"/>
+            <Button x:Name="BT_start_game" Margin="100,285,100,0" Content="JOUER UNE PARTIE" VerticalAlignment="Top" FontSize="15" Background="#252531" Foreground="White" BorderBrush="Black" Height="30" Style="{StaticResource BoutonApparence}" Click="BT_start_game_Click"/>
             <Button x:Name="BT_main_exit" Margin="100,250,100,0" Content="QUITTER LE JEU" VerticalAlignment="Top" FontSize="15" Background="#252531" Foreground="Red" BorderBrush="Red" Height="30" Style="{StaticResource BoutonApparence}" Click="BT_exit_Click"/>
         </Grid>
     </Grid>
