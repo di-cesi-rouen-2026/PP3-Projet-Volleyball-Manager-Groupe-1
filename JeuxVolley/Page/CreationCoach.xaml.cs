@@ -34,7 +34,12 @@ namespace JeuxVolley
 
         private void BT_selection_photo_Click(object sender, RoutedEventArgs e)
         {
-            // a faire
+            var selectedPortrait = PortraitSelectionWindow.SelectPortrait(Window.GetWindow(this));
+            if (selectedPortrait is not null)
+            {
+                IMG_creationcoach_photo_coach.Source = new System.Windows.Media.Imaging.BitmapImage(
+                    new Uri(selectedPortrait, UriKind.Absolute));
+            }
         }
 
 

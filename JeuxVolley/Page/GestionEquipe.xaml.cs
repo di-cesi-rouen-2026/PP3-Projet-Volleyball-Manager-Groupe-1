@@ -30,7 +30,7 @@ namespace JeuxVolley
 
         private void BT_continuer_Click(object sender, RoutedEventArgs e)
         {
-            NavigationService.Navigate(new Accueil());
+            NavigationService.Navigate(new Terrain());
         }
     }
 }

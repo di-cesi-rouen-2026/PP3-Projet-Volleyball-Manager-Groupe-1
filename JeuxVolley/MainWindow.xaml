@@ -4,34 +4,56 @@
         Title="VolleyBall Manager"
         Height="600"
         Width="1000"
+        MinWidth="500"
+        MinHeight="300"
         WindowStartupLocation="CenterScreen"
-        ResizeMode="NoResize"
+        ResizeMode="CanResize"
         WindowStyle="None"
         Icon="/images/Icon.ico"
-        Background="White">
+        Background="#181B22">
+
+    <WindowChrome.WindowChrome>
+        <WindowChrome CaptionHeight="0"
+                      ResizeBorderThickness="6"
+                      GlassFrameThickness="0"
+                      UseAeroCaptionButtons="False"/>
+    </WindowChrome.WindowChrome>
 
     <Grid>
+        <Grid.Background>
+            <ImageBrush ImageSource="/images/Background-Menu.png"
+                        Stretch="Uniform"
+                        RenderOptions.BitmapScalingMode="NearestNeighbor"/>
+        </Grid.Background>
+
         <Grid.RowDefinitions>
-            <!-- Barre de titre -->
             <RowDefinition Height="40"/>
 
-            <!-- Contenu de l'application -->
             <RowDefinition Height="*"/>
         </Grid.RowDefinitions>
 
-        <!-- BARRE DE TITRE -->
         <Grid Grid.Row="0"
               Background="#20232B"
               MouseLeftButtonDown="Barre_MouseLeftButtonDown">
 
-            <TextBlock Text="VolleyBall Manager"
-                       Foreground="White"
-                       FontSize="14"
-                       FontWeight="SemiBold"
-                       VerticalAlignment="Center"
-                       Margin="15,0"/>
+            <StackPanel Orientation="Horizontal"
+                        VerticalAlignment="Center"
+                        Margin="12,0">
 
-            <!-- BOUTONS -->
+                <Image Source="/images/Icon.ico"
+                       Width="20"
+                       Height="20"
+                       VerticalAlignment="Center"
+                       Margin="0,0,10,0"
+                       RenderOptions.BitmapScalingMode="NearestNeighbor"/>
+
+                <TextBlock Text="VolleyBall Manager"
+                           Foreground="White"
+                           FontSize="14"
+                           FontWeight="SemiBold"
+                           VerticalAlignment="Center"/>
+            </StackPanel>
+
             <StackPanel Orientation="Horizontal"
                         HorizontalAlignment="Right">
 
@@ -42,6 +64,13 @@
                         BorderThickness="0"
                         Click="Reduire_Click"/>
 
+                <Button Content="□"
+                        Width="45"
+                        Background="Transparent"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Click="Agrandir_Click"/>
+
                 <Button Content="✕"
                         Width="45"
                         Background="Transparent"
@@ -51,12 +80,12 @@
             </StackPanel>
         </Grid>
 
-        <!-- CONTENU PRINCIPAL -->
         <Frame x:Name="MainFrame"
-       Grid.Row="1"
-       NavigationUIVisibility="Hidden"
-       HorizontalAlignment="Stretch"
-       VerticalAlignment="Stretch"/>
-
+               Grid.Row="1"
+               Source="Page/Accueil.xaml"
+               Background="Transparent"
+               NavigationUIVisibility="Hidden"
+               HorizontalAlignment="Stretch"
+               VerticalAlignment="Stretch"/>
     </Grid>
 </Window>

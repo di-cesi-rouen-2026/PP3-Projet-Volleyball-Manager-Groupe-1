@@ -1,0 +1,89 @@
+﻿<Page x:Class="JeuxVolley.Terrain"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      xmlns:local="clr-namespace:JeuxVolley"
+      mc:Ignorable="d"
+      d:DesignHeight="600" d:DesignWidth="1000"
+      HorizontalAlignment="Stretch"
+      VerticalAlignment="Stretch"
+      Title="VolleyBall Manager">
+
+    <Grid Background="#181B22"
+          HorizontalAlignment="Stretch"
+          VerticalAlignment="Stretch">
+        <Viewbox Stretch="Uniform"
+                 HorizontalAlignment="Stretch"
+                 VerticalAlignment="Stretch">
+            <Grid Width="1000" Height="600" RenderOptions.BitmapScalingMode="NearestNeighbor">
+
+                <!-- TERRAIN -->
+                <Image x:Name="ImageTerrain"
+                       Source="/images/Terrain.png"
+                       Stretch="Fill"
+                       RenderOptions.BitmapScalingMode="NearestNeighbor"/>
+
+                <!-- SCORE ET BOUTON PAUSE -->
+                <Border Width="100" Height="32" Background="#20232B" BorderBrush="#4A5060" BorderThickness="1" CornerRadius="8" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,12,0,0" Panel.ZIndex="5">
+                    <TextBlock x:Name="TxtScore" Text="E1 1 - 1 E2" Foreground="White" FontSize="12" FontWeight="SemiBold" HorizontalAlignment="Center" VerticalAlignment="Center" TextAlignment="Center"/>
+                </Border>
+
+                <Button Content="Pause" Width="100" Height="32" Background="#20232B" Foreground="White" BorderBrush="#4A5060" BorderThickness="1" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,12,18,0" Panel.ZIndex="5" Click="BtnPause_Click">
+                    <Button.Resources>
+                        <Style TargetType="Border">
+                            <Setter Property="CornerRadius" Value="8"/>
+                        </Style>
+                    </Button.Resources>
+                </Button>
+
+                <!-- JOUEURS -->
+                <Image x:Name="joueur1" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="165,115,0,0" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+                <Image x:Name="joueur2" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="165,0,0,0" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+                <Image x:Name="joueur3" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="165,0,0,115" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+
+                <Image x:Name="joueur4" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="295,115,0,0" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+                <Image x:Name="joueur5" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="295,0,0,0" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+                <Image x:Name="joueur6" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="295,0,0,115" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+
+                <Image x:Name="joueur7" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,115,295,0" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+                <Image x:Name="joueur8" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,295,0" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+                <Image x:Name="joueur9" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,295,115" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+
+                <Image x:Name="joueur10" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,115,165,0" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+                <Image x:Name="joueur11" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,165,0" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+                <Image x:Name="joueur12" Source="/images/perso_no_background.png" Width="78" Height="78" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,165,115" Panel.ZIndex="2" Cursor="Hand" MouseEnter="Joueur_MouseEnter" MouseLeave="Joueur_MouseLeave"/>
+
+                <!-- INFOS JOUEUR AU SURVOL -->
+                <Border x:Name="CarteInfosJoueur" Visibility="Collapsed" IsHitTestVisible="False" Background="#20232B" BorderBrush="#5B6275" BorderThickness="1" CornerRadius="8" Padding="14,10" HorizontalAlignment="Left" VerticalAlignment="Top" Panel.ZIndex="10">
+                    <TextBlock x:Name="TxtInfosJoueur" Foreground="White" FontSize="13" LineHeight="19" FontWeight="Medium"/>
+                </Border>
+
+                <!-- POP-UP 1 : CHOIX DU MODE AU DÉMARRAGE -->
+                <Grid x:Name="PopupChoixMode" Background="#88000000" Visibility="Visible" Panel.ZIndex="20">
+                    <Border Background="#20232B" BorderBrush="#5B6275" BorderThickness="1.5" CornerRadius="10" Width="310" Padding="16" HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <StackPanel>
+                            <TextBlock Text="Comment voulez vous jouer" Foreground="White" FontSize="16" FontWeight="Bold" TextAlignment="Center" Margin="0,0,0,14"/>
+
+                            <Button Content="Classique" Height="40" Margin="0,0,0,8" Background="#2C313C" Foreground="White" BorderBrush="#4A5060" BorderThickness="1" FontSize="14" Cursor="Hand" Click="ModeClassique_Click"/>
+
+                            <Button Content="Tricher" Height="40" Background="#2C313C" Foreground="White" BorderBrush="#4A5060" BorderThickness="1" FontSize="14" Cursor="Hand" Click="ModeTricher_Click"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+
+                <!-- POP-UP 2 : MENU PAUSE (SANS LE CHOIX DU MODE) -->
+                <Grid x:Name="PopupPause" Background="#88000000" Visibility="Collapsed" Panel.ZIndex="30">
+                    <Border Background="#20232B" BorderBrush="#5B6275" BorderThickness="1.5" CornerRadius="10" Width="280" Padding="18" HorizontalAlignment="Center" VerticalAlignment="Center">
+                        <StackPanel>
+                            <TextBlock Text="Pause" Foreground="White" FontSize="18" FontWeight="Bold" TextAlignment="Center" Margin="0,0,0,14"/>
+
+                            <Button Content="Reprendre" Height="40" Background="#2C313C" Foreground="White" BorderBrush="#4A5060" BorderThickness="1" FontSize="14" Cursor="Hand" Click="BtnReprendre_Click"/>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+
+            </Grid>
+        </Viewbox>
+    </Grid>
+</Page>

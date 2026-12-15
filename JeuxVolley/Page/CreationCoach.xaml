@@ -5,10 +5,11 @@
       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
       xmlns:local="clr-namespace:JeuxVolley"
       mc:Ignorable="d"
-      Title="VolleyBall Manager" Height="600" Width="1000"
-      FontFamily="Segoe UI">
+      d:DesignHeight="600" d:DesignWidth="1000"
+      Title="VolleyBall Manager">
 
-    <Grid Width="1000" Height="600" AutomationProperties.Name="1">
+    <Viewbox Stretch="UniformToFill">
+        <Grid Width="1000" Height="600" AutomationProperties.Name="1">
         <Grid.RowDefinitions>
             <RowDefinition Height="50"/>
             <RowDefinition Height="75"/>
@@ -22,16 +23,12 @@
             <ColumnDefinition Width="200"/>
         </Grid.ColumnDefinitions>
 
-        <Grid.Background>
-            <ImageBrush ImageSource="/images/Background-Menu.png"/>
-        </Grid.Background>
-
         <Grid Grid.ColumnSpan="3" Grid.Row="0" Style="{StaticResource HeaderApparence}">
-            <Button x:Name="BT_creationcoach_return" HorizontalAlignment="Left" Margin="20,0" Width="90"  Content="← RETOUR" FontSize="15" Background="#252531" Foreground="White" BorderBrush="Black" Height="30" Style="{StaticResource BoutonApparence}" Click="BT_back_Click"/>
+            <Button x:Name="BT_creationcoach_return" HorizontalAlignment="Left" Margin="20,0" Width="100" Content="← RETOUR" FontSize="15" Background="#252531" Foreground="White" BorderBrush="Black" Height="32" Style="{StaticResource BoutonApparence}" Click="BT_back_Click"/>
             <TextBlock Style="{StaticResource HeaderTitleStyle}" />
         </Grid>
 
-        <Grid Grid.Column="1" Grid.Row="2" Width="600" Height="350" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <Grid Grid.Column="1" Grid.Row="2" Width="600" Height="350" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="0,-40,0,0">
             <Grid.Background>
                 <ImageBrush ImageSource="/images/menu.jpg" Stretch="Fill"/>
             </Grid.Background>
@@ -106,7 +103,8 @@
                 </StackPanel>
             </Grid>
 
-            <Button x:Name="BT_creationcoach_continue" Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,14,0,0" Width="190" Height="28" Content="CONTINUER →" FontSize="12" FontWeight="Bold" Background="#CC8238" Foreground="White" BorderBrush="#895500" Style="{StaticResource BoutonApparence}" Click="BT_continuer_Click"/>
+            <Button x:Name="BT_creationcoach_continue" Grid.Row="2" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,14,0,0" Width="220" Height="38" Content="CONTINUER →" FontSize="12" FontWeight="Bold" Background="#CC8238" Foreground="White" BorderBrush="#895500" Style="{StaticResource BoutonApparence}" Click="BT_continuer_Click"/>
         </Grid>
-    </Grid>
+        </Grid>
+    </Viewbox>
 </Page>

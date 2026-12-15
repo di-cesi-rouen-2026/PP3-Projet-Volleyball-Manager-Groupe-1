@@ -35,7 +35,12 @@ namespace JeuxVolley
 
         private void BT_selection_photo_Click(object sender, RoutedEventArgs e)
         {
-            // a faire
+            var selectedPortrait = PortraitSelectionWindow.SelectPortrait(Window.GetWindow(this));
+            if (selectedPortrait is not null)
+            {
+                IMG_creationjoueur_photo_joueur.Source = new System.Windows.Media.Imaging.BitmapImage(
+                    new Uri(selectedPortrait, UriKind.Absolute));
+            }
         }
 
         private void TB_creationjoueur_firstname_TextChanged(object sender, TextChangedEventArgs e)

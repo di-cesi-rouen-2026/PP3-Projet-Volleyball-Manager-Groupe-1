@@ -9,9 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="images\59070191-user-icon-man-profile-businessman-avatar-person-icon-in-vector-illustration %281%29.png" />
     <None Remove="images\Background-Menu.png" />
     <None Remove="images\menu.jpg" />
+    <None Remove="images\perso_no_background.png" />
+    <None Remove="images\Terrain.png" />
   </ItemGroup>
 
   <ItemGroup>
@@ -19,9 +20,13 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Resource Include="images\59070191-user-icon-man-profile-businessman-avatar-person-icon-in-vector-illustration (1).png">
-      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
-    </Resource>
+    <Content Include="..\Personnages\*.png">
+      <Link>Personnages\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
     <Resource Include="images\perso.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
@@ -32,6 +37,12 @@
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
     <Resource Include="images\menu.jpg">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="images\perso_no_background.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="images\Terrain.png">
       <CopyToOutputDirectory>Never</CopyToOutputDirectory>
     </Resource>
   </ItemGroup>
