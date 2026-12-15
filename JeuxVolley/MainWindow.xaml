@@ -1,55 +1,62 @@
-﻿<Window x:Class="MatchWpf.MainWindow"
+﻿<Window x:Class="JeuxVolley.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Variation du Match" Height="500" Width="650"
-        Background="#0F172A" Foreground="White">
-    <Grid Margin="20">
+        Title="VolleyBall Manager"
+        Height="600"
+        Width="1000"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        WindowStyle="None"
+        Icon="/images/Icon.ico"
+        Background="White">
+
+    <Grid>
         <Grid.RowDefinitions>
-            <RowDefinition Height="Auto"/>
+            <!-- Barre de titre -->
+            <RowDefinition Height="40"/>
+
+            <!-- Contenu de l'application -->
             <RowDefinition Height="*"/>
-            <RowDefinition Height="Auto"/>
         </Grid.RowDefinitions>
 
-        <!-- Tableau d'affichage du Score -->
-        <Border Grid.Row="0" Background="#1E293B" CornerRadius="10" Padding="15" Margin="0,0,0,20">
-            <Grid>
-                <Grid.ColumnDefinitions>
-                    <ColumnDefinition Width="*"/>
-                    <ColumnDefinition Width="Auto"/>
-                    <ColumnDefinition Width="*"/>
-                </Grid.ColumnDefinitions>
+        <!-- BARRE DE TITRE -->
+        <Grid Grid.Row="0"
+              Background="#20232B"
+              MouseLeftButtonDown="Barre_MouseLeftButtonDown">
 
-                <StackPanel Grid.Column="0" HorizontalAlignment="Center">
-                    <TextBlock Text="JOUEUR" FontSize="14" Foreground="#94A3B8" HorizontalAlignment="Center"/>
-                    <TextBlock Text="{Binding ScoreJoueur}" FontSize="36" FontWeight="Bold" Foreground="#38BDF8" HorizontalAlignment="Center"/>
-                </StackPanel>
+            <TextBlock Text="VolleyBall Manager"
+                       Foreground="White"
+                       FontSize="14"
+                       FontWeight="SemiBold"
+                       VerticalAlignment="Center"
+                       Margin="15,0"/>
 
-                <TextBlock Grid.Column="1" Text="VS" FontSize="20" FontWeight="Bold" Foreground="#64748B" VerticalAlignment="Center"/>
+            <!-- BOUTONS -->
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Right">
 
-                <StackPanel Grid.Column="2" HorizontalAlignment="Center">
-                    <TextBlock Text="IA" FontSize="14" Foreground="#94A3B8" HorizontalAlignment="Center"/>
-                    <TextBlock Text="{Binding ScoreIA}" FontSize="36" FontWeight="Bold" Foreground="#F43F5E" HorizontalAlignment="Center"/>
-                </StackPanel>
-            </Grid>
-        </Border>
+                <Button Content="—"
+                        Width="45"
+                        Background="Transparent"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Click="Reduire_Click"/>
 
-        <!-- Console de texte (remplace les Console.WriteLine) -->
-        <Border Grid.Row="1" Background="#020617" CornerRadius="8" Padding="15" BorderBrush="#334155" BorderThickness="1">
-            <ScrollViewer x:Name="ScrollLogs" VerticalScrollBarVisibility="Auto">
-                <TextBlock Text="{Binding LogsText}" FontSize="15" FontFamily="Consolas" Foreground="#F8FAFC" TextWrapping="Wrap"/>
-            </ScrollViewer>
-        </Border>
+                <Button Content="✕"
+                        Width="45"
+                        Background="Transparent"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Click="Fermer_Click"/>
+            </StackPanel>
+        </Grid>
 
-        <!-- Bouton d'action -->
-        <Button Grid.Row="2" Content="{Binding BoutonTexte}" Command="{Binding DemarrerMatchCommand}" 
-                IsEnabled="{Binding CanStartMatch}" Height="45" Margin="0,20,0,0" 
-                Background="#0284C7" Foreground="White" FontSize="16" FontWeight="Bold"
-                BorderThickness="0" Cursor="Hand">
-            <Button.Resources>
-                <Style TargetType="Border">
-                    <Setter Property="CornerRadius" Value="8"/>
-                </Style>
-            </Button.Resources>
-        </Button>
+        <!-- CONTENU PRINCIPAL -->
+        <Frame x:Name="MainFrame"
+       Grid.Row="1"
+       NavigationUIVisibility="Hidden"
+       HorizontalAlignment="Stretch"
+       VerticalAlignment="Stretch"/>
+
     </Grid>
 </Window>
