@@ -5,12 +5,26 @@ obj/
 # Réglages personnels des IDE
 .idea/
 .vs/
+.vscode/
 *.user
+*.suo
+*.swp
+*.swo
+*.[0-9]backup
+.settings/
 
 # Fichiers système
 .DS_Store
 Thumbs.db
 
-# Secrets : jamais dans un dépôt
+# Secrets et configuration locale : jamais dans un dépôt
 .env
+.env.*.local
 *.secret
+
+# Fichiers temporaires et logs
+logs/
+*.log
+*.tmp
+temp/
+.tmp/

@@ -29,6 +29,11 @@ namespace JeuxVolley
             NavigationService.Navigate(new Creation());
         }
 
+        private void BT_start_game_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new JouerMatch());
+        }
+
         private void BT_resume_Click(object sender, RoutedEventArgs e)
         {
             // a faire
