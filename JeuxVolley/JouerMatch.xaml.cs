@@ -36,7 +36,6 @@ namespace JeuxVolley
             BtnRapide.Visibility = Visibility.Visible;
             BtnOui.Visibility = Visibility.Collapsed;
             BtnNon.Visibility = Visibility.Collapsed;
-            BtnRejouer.Visibility = Visibility.Collapsed;
         }
 
         // Remplace Console.WriteLine avec défilement automatique
@@ -90,7 +89,6 @@ namespace JeuxVolley
             }
 
             await Task.Delay(1500);
-            BtnRejouer.Visibility = Visibility.Visible;
         }
 
         private async void BtnOui_Click(object sender, RoutedEventArgs e)
@@ -107,7 +105,6 @@ namespace JeuxVolley
             BtnNon.Visibility = Visibility.Collapsed;
 
             Log("Bah pourquoi tu lances le jeu alors ? Allez à la niche.");
-            BtnRejouer.Visibility = Visibility.Visible;
         }
 
         private void BtnRejouer_Click(object sender, RoutedEventArgs e)
@@ -309,7 +306,6 @@ namespace JeuxVolley
                 Log($"Vous êtes catastrophique, vous avez perdu {point} à {pointad}.");
             }
 
-            BtnRejouer.Visibility = Visibility.Visible;
         }
     }
 }

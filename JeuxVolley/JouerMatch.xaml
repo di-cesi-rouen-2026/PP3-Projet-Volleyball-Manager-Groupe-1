@@ -25,7 +25,6 @@
             <Button x:Name="BtnOui" Content="Oui, prêt !" Padding="15,8" Margin="5" Visibility="Collapsed" Click="BtnOui_Click"/>
             <Button x:Name="BtnNon" Content="Non" Padding="15,8" Margin="5" Visibility="Collapsed" Click="BtnNon_Click"/>
 
-            <Button x:Name="BtnRejouer" Content="Rejouer" Padding="15,8" Margin="5" Visibility="Collapsed" Click="BtnRejouer_Click"/>
         </StackPanel>
 
         <!-- Console de sortie (Log du match) -->
